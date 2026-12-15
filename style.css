@@ -1,0 +1,589 @@
+
+/* ==============================
+   GLOBAL STYLES
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f7f5f0;
+    color: #252b36;
+}
+
+.tag {
+    color: #ad8057;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+p {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+h1 span,
+h2 span {
+    color: #b18a60;
+}
+
+/* ==============================
+   NAVIGATION BAR
+============================== */
+
+header {
+    padding: 25px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #454545;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #b18a60;
+}
+
+/* ==============================
+   COMMON BUTTON
+============================== */
+
+.btn {
+    display: inline-block;
+    background: #252b36;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #b18a60;
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   HOME - HERO SECTION
+============================== */
+
+.hero {
+    min-height: 80vh;
+    padding: 65px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 65px;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 530px;
+}
+
+.hero-content h1 {
+    font-size: 68px;
+    line-height: 1.12;
+    font-weight: 600;
+    margin: 28px 0;
+}
+
+.hero-content h1 span {
+    color: #b18a60;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.hero-content p {
+    max-width: 450px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #777;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-top: 30px;
+}
+
+.text-link {
+    text-decoration: none;
+    color: #252b36;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.text-link:hover {
+    color: #b18a60;
+}
+
+.hero-note {
+    margin-top: 55px;
+    font-size: 12px;
+    color: #999;
+    letter-spacing: 1px;
+}
+
+.hero-note span {
+    color: #b18a60;
+    font-size: 19px;
+    margin-right: 8px;
+}
+
+/* Hero Image */
+
+.hero-visual {
+    width: 45%;
+    position: relative;
+    padding: 20px 20px 45px 0;
+}
+
+.image-frame {
+    height: 450px;
+    overflow: hidden;
+    border-radius: 180px 180px 8px 8px;
+    box-shadow: 18px 18px 0 #e9dfd1;
+}
+
+.image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.floating-card {
+    position: absolute;
+    bottom: 5px;
+    left: -65px;
+    background: white;
+    padding: 20px 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 10px 35px #00000012;
+    border-radius: 8px;
+}
+
+.floating-icon {
+    font-size: 28px;
+    color: #b18a60;
+}
+
+.floating-card h3 {
+    font-size: 14px;
+}
+
+.floating-card p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #999;
+}
+
+.circle-text {
+    position: absolute;
+    right: -20px;
+    top: 30px;
+    background: #b18a60;
+    color: white;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* ==============================
+   HOME - INTRODUCTION
+============================== */
+
+.intro {
+    background: #eee9df;
+    padding: 85px 10%;
+    display: grid;
+    grid-template-columns: 25% 75%;
+}
+
+.intro-number {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #a27c53;
+}
+
+.intro-content {
+    max-width: 750px;
+}
+
+.intro-content h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.intro-content h2 span {
+    color: #b18a60;
+    font-style: italic;
+}
+
+.intro-content p {
+    margin-top: 20px;
+    max-width: 520px;
+}
+
+/* ==============================
+   HOME - HIGHLIGHTS
+============================== */
+
+.highlights {
+    padding: 100px 10%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin-top: 12px;
+    font-weight: 400;
+}
+
+.section-heading p {
+    font-size: 13px;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.highlight-card {
+    background: white;
+    padding: 35px 28px;
+    min-height: 270px;
+    position: relative;
+    border: 1px solid #eee9df;
+    transition: 0.3s;
+}
+
+.highlight-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px #00000010;
+}
+
+.highlight-card.featured {
+    background: #eae1d4;
+}
+
+.card-number {
+    color: #b18a60;
+    font-size: 12px;
+}
+
+.highlight-icon {
+    font-size: 32px;
+    margin: 25px 0 15px;
+    color: #b18a60;
+}
+
+.highlight-card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.highlight-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #777;
+}
+
+.card-arrow {
+    position: absolute;
+    right: 25px;
+    bottom: 20px;
+    color: #b18a60;
+    font-size: 20px;
+}
+
+/* ==============================
+   HOME - CALL TO ACTION
+============================== */
+
+.home-cta {
+    background: #252b36;
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.home-cta h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: 400;
+    margin: 22px 0 15px;
+}
+
+.home-cta h2 span {
+    color: #d0ae83;
+    font-style: italic;
+}
+
+.home-cta p {
+    color: #c0c0c0;
+    font-size: 14px;
+}
+
+.home-cta .btn {
+    background: #b18a60;
+    margin-top: 10px;
+}
+
+.home-cta .btn:hover {
+    background: white;
+    color: #252b36;
+}
+
+/* ==============================
+   ABOUT PAGE
+============================== */
+
+.about {
+    min-height: 78vh;
+    padding: 60px 10%;
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-image {
+    width: 45%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+/* ==============================
+   CONTACT PAGE
+============================== */
+
+.contact {
+    min-height: 78vh;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact h1 {
+    font-size: 48px;
+    margin: 22px 0;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: 35px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #ddd6ca;
+    background: white;
+    border-radius: 5px;
+    font-family: inherit;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #b18a60;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.contact button {
+    padding: 16px;
+    background: #252b36;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+    background: #b18a60;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+    border-top: 1px solid #e8e4dd;
+    font-size: 13px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media(max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 25px;
+    }
+
+    /* Home Hero */
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 45px;
+    }
+
+    .hero-content p {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-visual {
+        width: 90%;
+        margin-top: 25px;
+    }
+
+    .image-frame {
+        height: 350px;
+    }
+
+    .floating-card {
+        left: -20px;
+    }
+
+    /* Introduction */
+
+    .intro {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .intro-content h2 {
+        font-size: 29px;
+    }
+
+    /* Highlights */
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .highlight-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* CTA */
+
+    .home-cta h2 {
+        font-size: 32px;
+    }
+
+    /* About */
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 320px;
+    }
+
+    .about-content h1 {
+        font-size: 40px;
+    }
+
+    /* Contact */
+
+    .contact h1 {
+        font-size: 36px;
+    }
+}
